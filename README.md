@@ -8,7 +8,7 @@
 
 Map PHP controller attributes to HTTP routes, with dependency injection and middleware.
 
-[Documentation](https://raxos.dev/router/) | [Packagist](https://packagist.org/packages/raxos/router) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/router/) | [Packagist](https://packagist.org/packages/raxos/router) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - Static and dynamic routes with typed path parameters.
 - Query, header, request-model and relation mapping attributes.
@@ -69,13 +69,13 @@ Path parameters use `$name`, matching the controller method parameter. Use `Http
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=router
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
